@@ -4,13 +4,13 @@ Convierte tu equipo en una impresora térmica virtual. Recibe comandos ESC/POS p
 
 ## Descargas
 
-| Sistema | Descargar 0.1.0-beta.1 |
+| Sistema | Descargar 0.1.0-beta.2 |
 | --- | --- |
-| Windows x64 | [EXE](https://github.com/elanderpa/level-virtual-printer-releases/releases/download/v0.1.0-beta.1/level-virtual-printer-0.1.0-beta.1-windows-x86_64.exe) |
-| Mac con Apple Silicon | [DMG](https://github.com/elanderpa/level-virtual-printer-releases/releases/download/v0.1.0-beta.1/level-virtual-printer-0.1.0-beta.1-darwin-aarch64.dmg) |
-| Mac con Intel | [DMG](https://github.com/elanderpa/level-virtual-printer-releases/releases/download/v0.1.0-beta.1/level-virtual-printer-0.1.0-beta.1-darwin-x86_64.dmg) |
-| Linux x64 | [AppImage](https://github.com/elanderpa/level-virtual-printer-releases/releases/download/v0.1.0-beta.1/level-virtual-printer-0.1.0-beta.1-linux-x86_64.AppImage) |
-| Debian y Ubuntu x64 | [DEB](https://github.com/elanderpa/level-virtual-printer-releases/releases/download/v0.1.0-beta.1/level-virtual-printer-0.1.0-beta.1-linux-x86_64.deb) |
+| Windows x64 | [EXE](https://github.com/elanderpa/level-virtual-printer-releases/releases/download/v0.1.0-beta.2/level-virtual-printer-0.1.0-beta.2-windows-x86_64.exe) |
+| Mac con Apple Silicon | [DMG](https://github.com/elanderpa/level-virtual-printer-releases/releases/download/v0.1.0-beta.2/level-virtual-printer-0.1.0-beta.2-darwin-aarch64.dmg) |
+| Mac con Intel | [DMG](https://github.com/elanderpa/level-virtual-printer-releases/releases/download/v0.1.0-beta.2/level-virtual-printer-0.1.0-beta.2-darwin-x86_64.dmg) |
+| Linux x64 | [AppImage](https://github.com/elanderpa/level-virtual-printer-releases/releases/download/v0.1.0-beta.2/level-virtual-printer-0.1.0-beta.2-linux-x86_64.AppImage) |
+| Debian y Ubuntu x64 | [DEB](https://github.com/elanderpa/level-virtual-printer-releases/releases/download/v0.1.0-beta.2/level-virtual-printer-0.1.0-beta.2-linux-x86_64.deb) |
 
 [Versiones y firmas](https://github.com/elanderpa/level-virtual-printer-releases/releases). Este repositorio contiene la distribución pública de la aplicación.
 
